@@ -10,12 +10,6 @@ pipeline {
     }
 
     stages {
-        stage('Build') {
-            steps {
-                sh 'mvn -q -DskipTests package'
-            }
-        }
-
         stage('Docker Build') {
             steps {
                 sh 'docker build -t ${FULL_IMAGE} -t ${LATEST_IMAGE} .'
