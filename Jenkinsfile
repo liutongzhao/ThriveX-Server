@@ -11,9 +11,6 @@ pipeline {
 
     stages {
         stage('Docker Build and Push') {
-            when {
-                branch 'blog_cuz'
-            }
             steps {
                 withCredentials([usernamePassword(credentialsId: 'github-container-registry', usernameVariable: 'DOCKER_USER', passwordVariable: 'DOCKER_PASSWORD')]) {
                     sh 'echo "$DOCKER_PASSWORD" | docker login ${REGISTRY} -u "$DOCKER_USER" --password-stdin'
