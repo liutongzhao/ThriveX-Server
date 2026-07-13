@@ -15,7 +15,7 @@ import javax.validation.constraints.Size;
 @TableName("comment")
 @EqualsAndHashCode(callSuper = true)
 public class Comment extends BaseModel {
-    @ApiModelProperty(value = "评论者名称", example = "宇阳", required = true)
+    @ApiModelProperty(value = "评论者名称", example = "铜罩", required = true)
     @NotBlank(message = "昵称不能为空", groups = {ValidationGroups.Create.class, ValidationGroups.Update.class})
     @Size(max = 50, message = "昵称不能超过50个字符", groups = {ValidationGroups.Create.class, ValidationGroups.Update.class})
     private String name;
@@ -24,12 +24,12 @@ public class Comment extends BaseModel {
     @Size(max = 255, message = "头像链接不能超过255个字符", groups = {ValidationGroups.Create.class, ValidationGroups.Update.class})
     private String avatar;
 
-    @ApiModelProperty(value = "评论者邮箱", example = "liuyuyang1024@yeah.net")
+    @ApiModelProperty(value = "评论者邮箱", example = "1917225343@qq.com")
     @Email(message = "邮箱格式不正确", groups = {ValidationGroups.Create.class, ValidationGroups.Update.class})
     @Size(max = 100, message = "邮箱不能超过100个字符", groups = {ValidationGroups.Create.class, ValidationGroups.Update.class})
     private String email;
 
-    @ApiModelProperty(value = "评论者网站", example = "https://liuyuyang.net")
+    @ApiModelProperty(value = "评论者网站", example = "https://www.cuzisme.com")
     @Size(max = 500, message = "网站链接不能超过500个字符", groups = {ValidationGroups.Create.class, ValidationGroups.Update.class})
     private String url;
 
