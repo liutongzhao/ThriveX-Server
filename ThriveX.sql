@@ -26,7 +26,7 @@ CREATE TABLE `article` (
   `id` int NOT NULL AUTO_INCREMENT COMMENT '文章ID',
   `title` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci NOT NULL COMMENT '文章标题',
   `description` varchar(200) DEFAULT NULL COMMENT '文章介绍',
-  `content` text NOT NULL COMMENT '文章主要内容',
+  `content` mediumtext NOT NULL COMMENT '文章主要内容',
   `cover` varchar(300) DEFAULT NULL COMMENT '文章封面',
   `view` int DEFAULT '0' COMMENT '文章浏览量',
   `comment` int DEFAULT '0' COMMENT '评论数量',
